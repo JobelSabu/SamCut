@@ -1,0 +1,16 @@
+build/
+Runtime/
+Results/
+Data/
+*.zip
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.exe
+*.dll
+*.log
+__pycache__/
+.vs/
+*.user
+*.suo
